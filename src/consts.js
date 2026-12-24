@@ -16,7 +16,7 @@ const PROVIDERS = {
 	migu_unm: require('./provider/migu_unm'),
 	tencent: require('./provider/tencent'),
 	tidal: require('./provider/tidal'),
-	ximalaya: require('./provider/ximalaya'), 
+	ximalaya: require('./provider/ximalaya'),
 };
 
 module.exports = {
