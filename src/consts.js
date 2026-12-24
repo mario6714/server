@@ -12,6 +12,11 @@ const PROVIDERS = {
 	bilibili: require('./provider/bilibili'),
 	bilivideo: require('./provider/bilivideo'),
 	pyncmd: require('./provider/pyncmd'),
+	joox_unm: require('./provider/joox_unm'),
+	migu_unm: require('./provider/migu_unm'),
+	tencent: require('./provider/tencent'),
+	tidal: require('./provider/tidal'),
+	ximalaya: require('./provider/ximalaya'),
 };
 
 module.exports = {
