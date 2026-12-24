@@ -82,9 +82,9 @@ const track = (id) =>
 			.map((format) => single(id, format).catch(() => null))
 	)
 		.then((result) => result.find((url) => url) || Promise.reject())
-		.catch(() => insure().migu.track(id));
+		.catch(() => insure().migu_unm.track(id));
 
-const cs = getManagedCacheStorage('provider/migu');
+const cs = getManagedCacheStorage('provider/migu_unm');
 const check = (info) => cs.cache(info, () => search(info)).then(track);
 
 module.exports = { check, track };
