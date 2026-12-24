@@ -97,10 +97,10 @@ const track = (id) => {
 			if (songUrl) return songUrl;
 			else return Promise.reject();
 		})
-		.catch(() => insure().joox.track(id));
+		.catch(() => insure().joox_unm.track(id));
 };
 
-const cs = getManagedCacheStorage('provider/joox');
+const cs = getManagedCacheStorage('provider/joox_unm');
 const check = (info) => cs.cache(info, () => search(info)).then(track);
 
 module.exports = { check, track };
