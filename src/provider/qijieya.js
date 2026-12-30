@@ -1,4 +1,3 @@
-const select = require('./select');
 const request = require('../request');
 const { getManagedCacheStorage } = require('../cache');
 const select = require('./select');
