@@ -17,6 +17,7 @@ const PROVIDERS = {
 	tencent: require('./provider/tencent'),
 	tidal: require('./provider/tidal'),
 	ximalaya: require('./provider/ximalaya'),
+	qijieya: require('./provider/qijieya'),
 };
 
 module.exports = {
